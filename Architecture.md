@@ -8,7 +8,7 @@
 
 ### Page d'accueil
 
-La page d'accueil permet de se connecter et de s'inscrire dans le jeu. Un accès vers un mode d'essai est également permis pour tester l'application (fonction avancée).
+La page d'accueil permet de se connecter et de s'inscrire dans le jeu. Un accès vers un mode d'essai est également permis pour tester l'application (2ème version).
 
 ![Home page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/home.png)
 
@@ -36,16 +36,26 @@ Cette page a pour but de permettre au joueur de choisir un des 2 camps lors de s
 
 La page d'accueil de connexion accueil le joueur lors de sa connexion, on peut y voir des informations générales par exemple sur le serveur, des événements ou des nouveautés.
 
+Cette page remplace la page d'accueil une fois l'utilisateur connecté.
+
 ![Connected Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/connected.png)
 
 ### Page de la liste des adversaires
 
-Lorsque le joueur connecté appuie sur le bouton de menu "combat" il va accéder à une page avec la liste des adversaires possibles.
+Lorsque le joueur connecté appuie sur le bouton de menu "combat" il va accéder à une page avec la liste des adversaires possibles. Les joueurs sont obligatoirement de la faction adverse et si possible avec un niveau assez proche.
 
 ![Opponent list Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/opponentlist.png)
 
 ### Page de détails de l'adversaire
 
-Lorsque le joueur connecté choisi un adversaire dans liste des adversaires possibles, il a droit a un aperçu des détails de l'adversaire ainsi que les siennes afin de comparer pleinement ses possibilités de victoire. Une fonction avancé permettrait également un aperçu globale des chances de victoire calculée par le programme.
+Lorsque le joueur connecté choisi un adversaire dans liste des adversaires possibles, il a droit a un aperçu des détails de l'adversaire ainsi que les siennes afin de comparer pleinement ses possibilités de victoire. Finalement il peut combattre son adversaire en cliquant sur le bouton associé.
+
+Une fonction avancé permettrait également un aperçu globale des chances de victoire calculée par le programme.
 
 ![Opponent detail Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/opponentdetail.png)
+
+### Page de résultat du combat
+
+À la fin du combat, le serveur affiche le résultat du combat (victoire/défaite ou éventuellement égalité. À voir avec le système de combat) et les récompenses du joueur qui sont de l'argent virtuelle et de l'expérience pour monter de niveau.
+
+![Opponent result Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/opponentresult.png)
