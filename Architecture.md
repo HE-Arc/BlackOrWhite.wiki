@@ -6,6 +6,6 @@
 
 # Interface utilisateur / Maquette
 
-Page d'accueil
+### Page d'accueil
 
-TODO
+![Home page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/home.png)
