@@ -79,3 +79,5 @@ La page d'inventaire liste les objets que le joueur possède. La 1ère version c
 ![Inventory Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/inventory.png)
 
 ### Page du magasin
+
+La page du magasin liste les objets que le joueurs peut acheter. Le design est presque similaire à celui de l'inventaire mais le bouton "Équiper" est remplacé par le bouton "Acheter" et que l'affichage comprend le prix des armes. Il n'y a pas de mode de vente des objets du joueur pour le moment.
