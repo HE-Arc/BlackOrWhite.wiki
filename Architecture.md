@@ -1,10 +1,12 @@
 # Base de données
 
-### 1st Version
+### 1ère version
 
 ![Database](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/BDD.png)
 
 # Interface utilisateur / Maquette
+
+## 1ère version
 
 ### Page d'accueil
 
@@ -72,6 +74,8 @@ La page de profil de joueur permet à celui-ci d'avoir un aperçu de ses équipe
 
 ### Page d'inventaire du joueur
 
+La page d'inventaire liste les objets que le joueur possède. La 1ère version comprend armes et boucliers. Il n'y a pas de restrictions d'équipements.
 
+![Inventory Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/inventory.png)
 
 ### Page du magasin
