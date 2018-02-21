@@ -1,5 +1,8 @@
 # Base de données
-TODO
+
+### 1st Version
+
+![Database](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/BDD.png)
 
 # Interface utilisateur / Maquette
 
