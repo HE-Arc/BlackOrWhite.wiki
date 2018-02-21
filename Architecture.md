@@ -8,7 +8,7 @@
 
 ### Page d'accueil
 
-La page d'accueil permet de se connecter et de s'inscrire dans le jeu. Un accès vers un mode d'essai est également permis pour tester l'application (2ème version).
+La page d'accueil introduit le nouveau client au site. Il comprend une description et permet de se connecter et de s'inscrire dans le jeu. Un accès vers un mode d'essai est également permis pour tester l'application (2ème version).
 
 ![Home page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/home.png)
 
@@ -59,3 +59,19 @@ Une fonction avancé permettrait également un aperçu globale des chances de vi
 À la fin du combat, le serveur affiche le résultat du combat (victoire/défaite ou éventuellement égalité. À voir avec le système de combat) et les récompenses du joueur qui sont de l'argent virtuelle et de l'expérience pour monter de niveau.
 
 ![Opponent result Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/opponentresult.png)
+
+### Page de profil du joueur
+
+La page de profil de joueur permet à celui-ci d'avoir un aperçu de ses équipement et de son image. informations, de ses attributs (force, défense, vitesse, agilité) ainsi que de ses statistiques. Cette page permet également (comme le bouton de menu du même nom) d'accéder à l'inventaire des armes et boucliers du joueur.
+
+![Character page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/character.png)
+
+![Character attributs Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/characterattributs.png)
+
+![Character statistiques Page](https://github.com/HE-Arc/BlackOrWhite/blob/master/doc/characterstatistiques.png)
+
+### Page d'inventaire du joueur
+
+
+
+### Page du magasin
